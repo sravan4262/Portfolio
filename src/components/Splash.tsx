@@ -74,7 +74,7 @@ export default function Splash({ onOpenJourney }: { onOpenJourney?: () => void }
           </h1>
 
           <p className="mx-auto mt-5 max-w-lg text-[15px] leading-relaxed text-muted md:mx-0 sm:text-base">
-            Nine years of writing software, two live apps of my own, and a
+            Ten years of writing software, two live apps of my own, and a
             co-founder badge along the way. So — how do you want the tour?
           </p>
 

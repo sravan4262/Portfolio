@@ -28,7 +28,7 @@ export function buildLog(stage: Stage, _mode: Mode): LogLine[] {
   switch (stage.type) {
     case "init":
       L.push({ kind: "out", text: "check out source" });
-      L.push({ kind: "out", text: "load 9 yrs exp" });
+      L.push({ kind: "out", text: "load 10+ yrs exp" });
       break;
     case "education":
       L.push({ kind: "out", text: "build M.S. EE" });

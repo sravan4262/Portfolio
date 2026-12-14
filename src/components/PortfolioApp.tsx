@@ -94,7 +94,7 @@ export default function PortfolioApp() {
           <h2 className="mt-3 max-w-3xl text-2xl font-bold leading-snug sm:text-3xl">
             {boringCopy
               ? "Senior engineer who ships — cloud, full-stack, and the AI in between."
-              : "Nine years of shipping — here's the build log, minus the boring parts."}
+              : "Ten years of shipping — here's the build log, minus the boring parts."}
           </h2>
           <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted">
             {boringCopy ? (
